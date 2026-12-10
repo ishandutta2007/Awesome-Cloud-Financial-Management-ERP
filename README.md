@@ -114,7 +114,7 @@ This repository tracks the modern Cloud Financial Management & ERP stack across 
 
 
 
-> The global Cloud Financial Management and ERP software market exceeds **$42 billion+** in 2026 and is projected to surpass **$88 billion by 2033** (**11.2%+ CAGR**), catalyzed by AI-native general ledgers (**Rillet**, **Campfire**), automated close platforms (**Numeric**, **BlackLine**), and mid-market ERP modernization (**Sage Intacct**, **Oracle NetSuite**, **Microsoft Dynamics 365**, **Workday**, **Acumatica**). Meanwhile, open-source platforms (**Odoo**, **ERPNext**, **Formance**, **TigerBeetle**, **Akaunting**, **Beancount**) give engineering-led finance organizations full transparency and programmatic control over their financial core.
+> The global Cloud Financial Management and ERP software market exceeds **$42 billion+** in 2026 and is projected to surpass **$88 billion by 2033** (**11.2%+ CAGR**), catalyzed by AI-native general ledgers (**Rillet**, **Campfire**), automated close platforms (**Numeric**, **BlackLine**), and mid-market ERP modernization (**Sage Intacct**, **Oracle NetSuite**, **Microsoft Dynamics 365**, **Workday**, **Acumatica**). The sector is **moderately fragmented**: while legacy and enterprise suites hold strong positions in upper-market deployments, no single winner-take-all vendor dominates across all company sizes, leaving substantial room for specialized AI-native ERPs, continuous close tools, and open-source platforms (**Odoo**, **ERPNext**, **Formance**, **TigerBeetle**, **Akaunting**, **Beancount**).
 
 
 
@@ -149,3 +149,36 @@ Below is a detailed comparison of commercial Cloud Financial Management, AI-Nati
 | **[Acumatica Cloud ERP](https://acumatica.com)** | **~$2B+ Est. Scale** (EQT Private Equity backed) | ☁️ Modern mid-market cloud ERP featuring consumption-based (unlimited user) licensing and multi-entity financial management. | Multi-currency GL, deferred revenue, AP/AR, project accounting, distribution & MRP | **Consumption-based Quote** (Priced by resource/transaction volume rather than per-seat) | **No permanent free tier**; partner-led personalized demo and sandbox evaluation |
 
 | **[Rillet](https://rillet.com)** | **~$200M+ Est. Valuation** ($38M+ raised, Series A; Sequoia & First Round) | ⚡ AI-native ERP built specifically for high-growth SaaS and usage-based companies replacing NetSuite with zero-ETL billing sync. | Automated ASC 606 revenue recognition, Stripe/Salesforce sync, real-time SaaS metrics | **Quote-based** (Tiered annual subscription based on company ARR and transaction volume) | **No permanent free tier**; personalized live migration demo & custom close assessment |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Open-source ERP, programmable financial ledgers, and plain-text accounting repositories give engineering-led finance teams full data ownership, auditability, and programmatic control over their general ledger.
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Project | Category | Primary Stack | Core Financial & ERP Capabilities |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Full-Stack Modular ERP | Python, JavaScript | Double-entry accounting, invoicing, multi-company consolidation, inventory, CRM, and automated bank synchronization. |
+| **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Full-Stack Modular ERP | Python, Frappe | Multi-currency general ledger, AP/AR, asset management, payroll, manufacturing, and built-in financial reporting. |
+| **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers) | Programmable Financial Ledger | Zig | High-throughput distributed financial accounting database designed for strict serializability and double-entry ledger workloads. |
+| **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | SME Accounting Suite | PHP, Laravel | Online invoicing, expense tracking, cash flow dashboards, multi-currency support, and extensible app marketplace. |
+| **[Dolibarr](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) | Modular ERP & CRM | PHP | Double-entry accounting, billing, bank reconciliation, HR, and inventory management for SMEs and freelancers. |
+| **[Beancount](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Plain-Text Accounting | Python | Git-friendly double-entry bookkeeping from plain-text files with strict balance assertions and SQL-like querying. |
+| **[hledger](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Plain-Text Accounting | Haskell | Fast, scriptable double-entry accounting across CLI, TUI, and web interfaces for personal and business ledgers. |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | SME Accounting Suite | TypeScript, Node.js | Modern double-entry accounting, automated financial statements, invoicing, and multi-currency ledger management. |
+| **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers) | Core Banking & Ledger | Java | Enterprise-grade core banking engine with general ledger, loan/savings accounting, and multi-tenant APIs. |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | Programmable Financial Ledger | Go | Immutable, event-sourced double-entry ledger with Numscript DSL for complex payment flows and reconciliation. |
+| **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers) | SME Accounting & ERP | Perl, PostgreSQL | PostgreSQL-backed double-entry accounting, order management, and multi-currency financial reporting. |
+| **[Tryton](https://github.com/tryton/tryton)** [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers) | Modular Business ERP | Python | Modular ERP framework with strong financial accounting, analytical reporting, and supply chain modules. |
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Whether you want to add a new **Cloud Financial Management**, **AI-native ERP**, **continuous close**, or **open-source accounting** project, please review [CONTRIBUTING.md](CONTRIBUTING.md) and open a pull request.
+
+## ⚖️ Disclaimer
+
+Pricing, market capitalization, valuation, and GitHub star counts are provided for informational comparison only and may change over time. Always verify current enterprise licensing and free-trial terms directly with each vendor.
